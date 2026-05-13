@@ -275,7 +275,7 @@ const FeaturedResidences = () => {
                     title="The Atelier Residences"
                     location="Kokapet"
                     price="Starting at ₹12.5 Cr"
-                    image="https://www.saamarthgroup.com/"
+                    image="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&q=80&w=800"
                     tag="Limited Release"
                 />
                 
